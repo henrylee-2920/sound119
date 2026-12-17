@@ -326,7 +326,7 @@ input[type=range]{accent-color:#ff5a14}
 
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;kakaoUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://open.kakao.com/o/s4VopyRi&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;floatingButtons&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;motion&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;kakaoUrl&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://open.kakao.com/o/s0Ol6T1i&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;floatingButtons&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;motion&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
 class Component extends DCLogic {
   state = { type: 'home', area: 1, grade: 'std', caseCat: '전체', submitted: false, formType: 'practice', scrolled: false, heroIdx: 0, vw: typeof window !== 'undefined' ? window.innerWidth : 1280, menuOpen: false };
 
@@ -473,14 +473,14 @@ class Component extends DCLogic {
           opacity: on ? 1 : 0, transform: on ? 'scale(1.08)' : 'scale(1)',
           transition: on ? 'opacity 1.8s ease, transform 7.5s linear' : 'opacity 1.8s ease, transform 0s linear 1.8s' } };
       }),
-      kakaoUrl: this.props.kakaoUrl || 'https://open.kakao.com/o/s4VopyRi',
+      kakaoUrl: this.props.kakaoUrl || 'https://open.kakao.com/o/s0Ol6T1i',
       kakaoTarget: '_blank',
       showFloat: this.props.floatingButtons ?? true,
       quick: [
         { sub: '1분 소요', title: '견적 계산기', href: '#estimate' },
         { sub: '무료', title: '현장 소음측정 신청', href: '#contact' },
         { sub: 'Portfolio', title: '시공사례 보기', href: '#cases' },
-        { sub: '평일 09–19시', title: '카카오톡 상담', href: 'https://open.kakao.com/o/s4VopyRi' }
+        { sub: '평일 09–19시', title: '카카오톡 상담', href: 'https://open.kakao.com/o/s0Ol6T1i' }
       ],
       fields: [
         { title: '주거 방음 공간', img: '주거 방음 공간 사진', desc: '집에서도 마음 놓고 연주하고 쉬는 공간.\n벽체·천장 차음과 바닥 완충 구조로\n이웃 걱정 없는 방을 만듭니다.', tags: '아파트 • 빌라 • 단독주택 • 오피스텔', f: 'images/n_11.jpg' },
