@@ -438,6 +438,7 @@ class Component extends DCLogic {
     const g = this.GRADES.find(x => x.id === s.grade);
     const fmt = n => (Math.round(n / 10) * 10).toLocaleString();
     const cases = [
+      { cat: '주거', title: '주거 음악 녹음실', meta: '흡음 벽체 · 슬랫 마감 · 차음 도어', f: 'images/home_recording_room.jpg' },
       { cat: '주거', title: '주거 피아노 연습실', meta: '흡음 천장 · 간접 조명 · 슬랫 흡음 벽체', f: 'images/home_piano_room.jpg' },
       { cat: '스튜디오', title: '녹음 · 작곡 스튜디오', meta: '슬랫 흡음 천장 · 간접 조명 · 차음 벽체', f: 'images/n_00.jpg' },
       { cat: '연습실·학원', title: '드럼 연습실', meta: '흡음 패널 마감 · 방진 바닥', f: 'images/n_13.jpg' },
