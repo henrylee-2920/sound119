@@ -504,9 +504,9 @@ class Component extends DCLogic {
       caseFilters: cats.map(c => ({ label: c, style: this.chip(c === s.caseCat, true), pick: () => this.setState({ caseCat: c }) })),
       visibleCases: s.caseCat === '전체' ? cases : cases.filter(c => c.cat === s.caseCat),
       reviews: [
-        { text: '친절하고 꼼꼼하게 시공해 주셔서 계속 킬사운드에 맡기고 있습니다.', who: '김○○ 교수님', where: '' },
-        { text: '생각보다 방음이 잘되어서 너무 만족합니다.', who: '김○○ 고객님', where: '' },
-        { text: '원하는 스타일로 마감해 주셔서 감사합니다.', who: '이○○ 고객님', where: '' },
+        { text: '친절하고 꼼꼼하게 시공해 주셔서 계속 킬사운드에 맡기고 있습니다.', who: '김○○ 교수님', where: '빌라 · 동작구' },
+        { text: '생각보다 방음이 잘되어서 너무 만족합니다.', who: '김○○ 고객님', where: '아파트 · 서초구' },
+        { text: '원하는 스타일로 마감해 주셔서 감사합니다.', who: '이○○ 고객님', where: '아파트 · 광진구' },
         { text: '아랫집 민원 때문에 피아노를 거의 못 쳤는데, 시공 후에는 저녁에도 마음 편히 연습하고 있습니다. 시공 전후로 측정해서 보여주셔서 더 믿음이 갔어요.', who: '김○○ 고객님', where: '아파트 · 서대문구' },
         { text: '여러 업체에 견적을 받아봤는데 원인부터 제대로 측정해 주신 곳은 킬사운드뿐이었습니다. 측정해주시고 끝까지 시공해주셔서 마음에 들었습니다.', who: '박○○ 고객님', where: '연습실 · 분당' },
         { text: '회의실 대화가 밖으로 새던 문제가 깔끔하게 해결됐습니다. 영업에 지장 없도록 일정 맞춰 빠르게 마무리해 주셨어요.', who: '이○○ 대표님', where: '사무실 · 강남구' }
